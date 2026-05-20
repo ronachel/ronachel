@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ronachel !
 
-<!--
-**ronachel/ronachel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analytics student exploring the intersection of technology, research, and social impact.
 
-Here are some ideas to get you started:
+My projects focus on:
+- Data Analytics & Visualization
+- Public Policy & Civic Tech
+- Statistical Analysis
+- Social & Economic Data
+- Python & SQL Workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently interested in:
+- Data for Social Impact
+- Digital Governance
+- Behavioral & Social Analytics
+- Research-Oriented Analytics
+
+## Featured Projects
+- International Student Compliance Analytics
+- Global Gender Digital Divide Analysis
+- Religion & Happiness Cross-Country Study
+- MSME Revenue & Financing Analytics
+
+## Tools & Technologies
+Python • SQL • PostgreSQL • Pandas • Matplotlib • Power BI • Jupyter Notebook
